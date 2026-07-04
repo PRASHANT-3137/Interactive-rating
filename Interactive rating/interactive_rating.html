@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Interactive Rating</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="author" cloontent="Prashant">
+    <link rel="stylesheet" href="interactive_rating.css">
+    <link rel="icon" href="favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="rating_page">
+        <div class="pre_submit_state">
+            <img class="star_logo" src="icon-star.svg" alt="">
+            <div class="rating_feedback">
+                <h1>How did we do?</h1>
+                <p>Please let us know how we did with your support request.All feedback is appreciated to help us
+                    improve
+                    our offering!</p>
+            </div>
+            <div class="rating">
+                <button type="button">1</button>
+                <button type="button">2</button>
+                <button type="button">3</button>
+                <button type="button">4</button>
+                <button type="button">5</button>
+            </div>
+            <button class="submit_button" type="submit">Submit</button>
+        </div>
+        <div class="submitted_state">
+            <img class="receipt_logo" src="illustration-thank-you.svg" alt="">
+            <div class="rating_submitted">
+                <p>You selected <span class="selected_rating"></span> out of 5</p>
+            </div>
+            <div class="appreciation">
+                <h2>Thank you!</h2>
+                <p>We appreciate you taking the time to give a rating.If you ever need more support, don't hesitate to
+                    get in touch!</p>
+            </div>
+        </div>
+    </main>
+    <script src="interactive_rating.js"></script>
+</body>
+
+</html>
